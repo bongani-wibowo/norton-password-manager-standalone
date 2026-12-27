@@ -62,3 +62,4 @@ Set a short auto-lock timer on day one, something like five or ten minutes, and 
 Norton Password Manager Standalone is a product of NortonLifeLock Inc. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:d52c1d1a7c -->
+
